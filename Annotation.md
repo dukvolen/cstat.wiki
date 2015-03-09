@@ -15,7 +15,7 @@ In result of the project should be developed system for save statistics to datab
 10. Subsystem for executing handlers
 
 # Development Environment
-Language:
-***
- Python
-Project type: PyCharm
+_Language:_ Python
+_Project type:_ PyCharm
+_Frameworks:_ Flask (http://flask.pocoo.org/)
+ 
