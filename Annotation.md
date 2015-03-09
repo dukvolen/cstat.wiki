@@ -13,3 +13,9 @@ In result of the project should be developed system for save statistics to datab
 8. Subsystem for developing plugins for presentation makets
 9. Subsystem for developing handlers for calculating cache data
 10. Subsystem for executing handlers
+
+# Development Environment
+Language:
+***
+ Python
+Project type: PyCharm
