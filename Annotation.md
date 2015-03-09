@@ -9,7 +9,7 @@ In result of the project should be developed system for save statistics to datab
 5. Subsystem for administrating handlers
 5. Subsystem for creating "Presentation Maket"
 6. Subsystem for present Statistics Results
-7. Loggin subsystem system
+7. Subsystem system for manage users
 8. Subsystem for developing plugins for presentation makets
 9. Subsystem for developing handlers for calculating cache data
 10. Subsystem for executing handlers
