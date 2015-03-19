@@ -20,7 +20,6 @@ keys: __id, 'date', 'value'
 Monthly/Wekly/Daily Collections
 "Collection Name" = "Collection"_"Daily/Weekly/Monthly"
 
-//----------------------------------------------------------------
 {
    __id:<pname>_<Day/Week_Year/Month_Year>, // Data key
    'date':<Date Time>,                      // Date of data 
@@ -29,4 +28,8 @@ Monthly/Wekly/Daily Collections
 }
 keys: __id, date, pname
 
+//----------------------------------------------------------------
+## Meta Data Structure
+//----------------------------------------------------------------
+//----------------------------------------------------------------
 //----------------------------------------------------------------
