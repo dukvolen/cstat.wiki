@@ -13,6 +13,7 @@ Data Structure sent by users to database
    'values': [{'param':<value>}, ...] 
 }  
 keys: __id, 'date', 'value'
+
 ----------------------------------------------------------------
 
 ## Structured Data
