@@ -14,13 +14,13 @@ Data Structure sent by users to database
 }  
 keys: __id, 'date', 'value'
 
-----------------------------------------------------------------
+//----------------------------------------------------------------
 
 ## Structured Data
 Monthly/Wekly/Daily Collections
 "Collection Name" = "Collection"_"Daily/Weekly/Monthly"
 
-----------------------------------------------------------------
+//----------------------------------------------------------------
 {
    __id:<pname>_<Day/Week_Year/Month_Year>, // Data key
    'date':<Date Time>,                      // Date of data 
@@ -28,4 +28,5 @@ Monthly/Wekly/Daily Collections
    'value': <value>                         // Param Value: <string>, <numeric>, <array>
 }
 keys: __id, date, pname
-----------------------------------------------------------------
+
+//----------------------------------------------------------------
