@@ -5,12 +5,13 @@ Collections -> [documents] -> param -> value
 ## Raw Data Structure
 Data Structure sent by users to database
 "Collection Name" - data name
-`{
+
+{
    __id: <_id>,
    'date': <Date Time>,
    'tags':[tags ...],
    'values': [{'param':<value>}, ...] 
-}`  
+}  
 
 ## Structured Data
 Monthly/Wekly/Daily Collections
