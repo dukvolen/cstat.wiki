@@ -5,6 +5,7 @@ Collections -> [documents] -> param -> value
 ## Raw Data Structure
 Data Structure sent by users to database
 "Collection Name" - data name
+
     //----------------------------------------------------------------
     {
        __id: <_id>,
