@@ -3,7 +3,7 @@ In result of the project should be developed system for save statistics to datab
 
 # C-Stat System Elements
 1. Database for store results in universal form
-2. RestApi for saving data from consumers
+2. RestApi for saving data from users
 3. Subsystem form preparing chache data
 4. Scripts handlers for calculate chached data for metrics
 5. Subsystem for administrating handlers
